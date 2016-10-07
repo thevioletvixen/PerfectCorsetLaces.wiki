@@ -1,6 +1,6 @@
 Water diseases are any ailments brought on by drinking water contaminated by animal and human faeces that contain pathogenic microorganisms.
 
-Many disease groups may only partially be the result of water determinants. Even where water plays an important role in the [ecology of illness](https://thevioletvixenblogpage.wordpress.com/2016/10/06/popular-water-borne-illnesses/), it might be difficult to identify the relative significance of aquatic components of the local ecosystems.
+Many disease groups may only partially be the result of water determinants. Even where water plays an important role in the [**ecology of illness**](https://thevioletvixenblogpage.wordpress.com/2016/10/06/popular-water-borne-illnesses/), it might be difficult to identify the relative significance of aquatic components of the local ecosystems.
 
 **Water related diseases: **
 * Ascariasis 
@@ -41,7 +41,7 @@ The implicated water in these water disease outbreaks might be water of unknown 
 In developing nations four-fifths of all the ailments are due to water diseases, with diarrhea being the major reason for childhood death. 
 
 **Prevention**
-Clean water is a pre-requisite for lowering the [sprad of water-borne illness](http://globalhydration.com/common-waterborne-disease-bacteria-viruses-cysts/). It's well recognized that the dominance of water diseases may be cut down tremendously by safe disposal of faeces and provision of clean drinking water.
+Clean water is a pre-requisite for lowering the [**spread of water-borne illness**](http://globalhydration.com/common-waterborne-disease-bacteria-viruses-cysts/). It's well recognized that the dominance of water diseases may be cut down tremendously by safe disposal of faeces and provision of clean drinking water.
 
 Water is disinfected to destroy any pathogens, which might be found in the water supply and to stop them from growing once more in the distribution systems. Disinfection of water helps to stop the growth of pathogenic organisms and to protect public health. The choice of the disinfectant is determined by the water supply system and individual water quality.
 
