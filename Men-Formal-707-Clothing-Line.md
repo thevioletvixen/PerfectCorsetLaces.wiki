@@ -1,0 +1,9 @@
+[**707 Clothing Line**](http://www.humboldtclothing.com/) is a leading designer for men formal clothes. We specialize in making and designing suits and dress shirts for men that are separately crafted by hands allowing the designers to pay close attention to every detail of individual shirt or suit. Our collections are created with selected finest fabrics that are available all over the world, so as to create only the best shirts and suits for men.
+
+Men's suits and shirts should bring out the elegant look and style matching the personality of the person wearing the cloth. The available colors of men's wear at our stores are meant to bring out elegance and unique styles that suit men. The fabrics that we use are of pure cotton that guarantees the durability of the products. Since the clothes are made in our 707 Clothing line, it is easy to create a particular style that meets your demands once you place an order. Running out of your size of shirt or suit has never been a problem since all the clothes are home- made we can quickly design one for you that fits you perfectly.
+
+Stand out in a crowd and enjoy the confidence that comes with looking and feeling good. 707 Clothing does not just make any suits; we can add unique design elements that you would prefer to be changed on a particular piece of clothing. The garment can be done to meet your choice of design specifications. Do not put yourself to limits, consults with any 707 fashion designer so that we can create a partnership with you to design your choice of shirt or suit. 
+
+Though [**707 Clothing**](https://thevioletvixenblogpage.wordpress.com/2016/10/07/add-to-your-collection-awesome-420-apparel/) in male clientele, we still offer other services that include repairing women's clothes as well as alteration services. Other available services at the clothing line include dry cleaning to our clients only.
+
+
