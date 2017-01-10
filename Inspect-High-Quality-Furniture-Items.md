@@ -6,5 +6,5 @@ The material used in putting together the outer regions of the furniture is also
 
 To ensure that you get the quality you are looking for, always inspect the items before purchase. After all, you cannot be sure of high quality furniture just by glancing at it from a distance. Always get something that is easy to take care of so that you do not give up on it letting it age before its time.
 
-Some crucial features to consider when picking out **[high quality furniture](https://www.artesanosdesign.com/pages/furniture)** are the wood used on the piece, the joints for the piece, the drawers put on the piece whether a table or even a bed. Consider the springs, the frames, the upholstery and even the cushions.
+Some crucial features to consider when picking out **[high quality furniture](http://www.artesanos.com/)** are the wood used on the piece, the joints for the piece, the drawers put on the piece whether a table or even a bed. Consider the springs, the frames, the upholstery and even the cushions.
 
