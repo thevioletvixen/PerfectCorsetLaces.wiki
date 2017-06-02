@@ -1,0 +1,11 @@
+When shopping for a corset, it’s important to know what kind of boning it’s using so you can better understand the effects it will have. For example, flexible plastic boning will be cheaper but it won’t have the ability to really shape your body. On the other hand, steel boning is much more expensive but will provide a ‘true’ [corseting](http://customhomeinsights.wixsite.com/custom-home-insights/single-post/2017/06/01/What-is-a-Real-Waist-Trainer) experience and allow you to really shape your waist.
+
+While there are now a variety of boning options available for corsets, it wasn’t always that way. In fact, the corsets of the middle ages used only a stiffened paste to lend shape and smoothness to their garments. It was only in the 16th century when the whaling industry was booming and richer, heavier fabrics like silk and velvet was being imported that the boning we are familiar with became popular. 
+
+Whalebone corsets did not actually use the bones of the whale, but the ‘teeth’ of the baleen whale. This keratinous material is used to filter out the plankton the baleen whales eat. These undergarments produced a conical, V-shaped silhouette and were more focused on supporting the bust than accentuating the waist.
+
+In the 17th century, whalebone linings became distinct, separate undergarments that were called “stays”. It was in the early 19th century that the familiar hourglass silhouette and corsetry as we now know it became popular. At this time, corsets were using anything from wood, ivory, bone or baleen to produce their shape. 
+
+The mid 19th century brought more complex corsets and tighter lacing became popular. This meant that more boning was required to create the desired effect. Steel and baleen were the dominant materials used to make boning, but by the last quarter of the 19th century, baleen was becoming exorbitantly expensive and difficult to acquire. Because of this, manufacturers began experimenting with a variety of new options, such as cork strips, cording and Featherbone, which was made from the quills of feathers.
+
+Today, many [corsets](http://thevioletvixen.com/shop-by-corset-style/) use nylon or Rigilene boning (a flexible polyester), though plastic does not have the strength for traditional tightlacing and steel is still favored in high-quality corsets. 
