@@ -6,4 +6,4 @@ Stone cold fox revives the fashion of garments from as back as the 1920s. The de
 
 The clothing line uses various colors on each dress or can use a single color without blemishes. Dresses are either short sleeved or full arm sleeved. The dress robes are ideal for occasions such as weddings. [**Stone cold fox**](http://buddylove.com/) also designs attires for other special occasions such as dates, evening parties and cocktail dresses.
 
-The clothes are ordered by people across the globe via online platforms or by directly contacting the manufacturers by email. By ordering online, all your considerations are put into place therefore what you order is what you receive. Click Here for [WordPress seo plugins](http://www.recognizeseo.com/6-best-wordpress-plugins-for-higher-ranking-in-seo/).
+The clothes are ordered by people across the globe via online platforms or by directly contacting the manufacturers by email. By ordering online, all your considerations are put into place therefore what you order is what you receive. Click Here for [WordPress seo plugins](http://www.recognizeseo.com/6-best-wordpress-plugins-for-higher-ranking-in-seo/)........
