@@ -7,4 +7,4 @@ Naturally, the skin’s complexion is dictated by a natural pigment known as mel
  
 Another **[natural skin lightening ](https://www.skinrenews.com/)** tip is the use of milk products. Milk naturally contains lactic acid which has bleaching capabilities. Whereas some people prefer to use fresh milk, others prefer to use yogurt. All in all, the results are usually be the same. 
 
-What most people do not know is that a dehydrated skin contributes to an uneven skin tone. Honey simply counters this. It is both a bleaching and a moisturizing agent, thus killing two birds with one stone. What better natural skin lightening agent to use than honey. [Read more about Recognize SEO Services....](http://www.recognizeseo.com)....
+What most people do not know is that a dehydrated skin contributes to an uneven skin tone. Honey simply counters this. It is both a bleaching and a moisturizing agent, thus killing two birds with one stone. What better natural skin lightening agent to use than honey. [Read more about Recognize SEO Services....](http://www.recognizeseo.com).
