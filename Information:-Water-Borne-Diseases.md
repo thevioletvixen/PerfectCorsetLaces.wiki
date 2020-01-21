@@ -47,4 +47,4 @@ Water is disinfected to destroy any pathogens, which might be found in the water
 
 Without disinfection, the threat from waterborne disease is higher. 
 
-The two commonest ways to kill microorganisms in the water supply include irradiation using Ultra-Violet (UV) radiation and oxidation using chemicals like ozone, chlorine or chlorine dioxide.
+The two commonest ways to kill microorganisms in the water supply include irradiation using Ultra-Violet (UV) radiation and oxidation using chemicals like ozone, chlorine or chlorine dioxide. [Click Here for Best Wordpress SEO Plugins](http://www.recognizeseo.com/6-best-wordpress-plugins-for-higher-ranking-in-seo/).
