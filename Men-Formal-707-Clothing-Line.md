@@ -4,6 +4,6 @@ Men's suits and shirts should bring out the elegant look and style matching the 
 
 Stand out in a crowd and enjoy the confidence that comes with looking and feeling good. 707 Clothing does not just make any suits; we can add unique design elements that you would prefer to be changed on a particular piece of clothing. The garment can be done to meet your choice of design specifications. Do not put yourself to limits, consults with any 707 fashion designer so that we can create a partnership with you to design your choice of shirt or suit. 
 
-Though [**707 Clothing**](https://thevioletvixenblogpage.wordpress.com/2016/10/07/add-to-your-collection-awesome-420-apparel/) in male clientele, we still offer other services that include repairing women's clothes as well as alteration services. Other available services at the clothing line include dry cleaning to our clients only.
+Though [**707 Clothing**](https://thevioletvixenblogpage.wordpress.com/2016/10/07/add-to-your-collection-awesome-420-apparel/) in male clientele, we still offer other services that include repairing women's clothes as well as alteration services. Other available services at the clothing line include dry cleaning to our clients only. [Click Here](http://www.recognizeseo.com)......
 
 
