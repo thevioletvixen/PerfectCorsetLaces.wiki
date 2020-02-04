@@ -8,5 +8,6 @@ In the past, choosing gifts and awards often proved to be a daunting task. Howev
 
 Finding a safety award store should not be an uphill task. In recent years, several shops have opened up. Most of these safety award stores operate both physical shops as well as online stores. A simple search online will direct you to several reputable safety award stores, such as HSE Safety Awards.
  
-Despite the narrowed options, some people might still find it difficult to select a gift. The safety award store attendants can guide you through to choosing the most appropriate gift for specific individuals. 
+Despite the narrowed options, some people might still find it difficult to select a gift. The safety award store attendants can guide you through to choosing the most appropriate gift for specific individuals. [Click here for squarespace website optimization tips](http://www.recognizeseo.com/tips-for-squarespace-website-optimization/).
+
 
